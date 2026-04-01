@@ -1,0 +1,46 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+/*Mobile HP*/
+@media only screen and (min-width:480px) {
+    h1 {
+        font-size: xx-small;
+        background-color: palevioletred;
+    }
+
+    p {
+        background-color: brown;
+        font-family: 'Times New Roman', Times, serif;
+
+    }
+
+}
+
+/*Tablet-tab*/
+@media only screen and (min-width:768px) {
+    h1 {
+        font-size: medium;
+        background-color: lightcoral;
+    }
+
+    p {
+        background-color: blueviolet;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+}
+
+/*Laptop-pc*/
+@media only screen and (min-width:1200px) {
+    h1 {
+        font-size: xx-large;
+        background-color: maroon;
+    }
+
+    p {
+        background-color: blanchedalmond;
+        font-family: 'Times New Roman', Times, serif;
+
+    }
+}
